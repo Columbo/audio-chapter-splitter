@@ -27,7 +27,7 @@ classifiers = [
   "Topic :: Multimedia :: Sound/Audio",
 ]
 dependencies = [
-  "librosa>=0.10,<1.0",
+  "librosa>=0.10,<2.0",
   "numpy>=1.26,<3.0",
   "pydub>=0.25,<1.0",
 ]
